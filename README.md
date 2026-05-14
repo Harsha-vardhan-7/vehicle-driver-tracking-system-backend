@@ -89,21 +89,20 @@ vehicle-driver-tracking-system-backend
 
 ## How to Run
 
+### Clone Repository
+
+```bash
+git clone https://github.com/Harsha-vardhan-7/vehicle-driver-tracking-system-backend.git
+```
 1. Clone repository
 2. Create MySQL database and driver table
-3. Update database credentials inside Constants.java
+3. Update database credentials inside `Constants.java`
 4. Build project:
 
 ```bash
 mvn clean install
 ```
 5. Run `Application.java`
-
-### Clone Repository
-
-```bash
-git clone https://github.com/Harsha-vardhan-7/vehicle-driver-tracking-system-backend.git
-```
 
 ## Learning Outcomes
 
